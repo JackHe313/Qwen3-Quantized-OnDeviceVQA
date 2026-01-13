@@ -1,3 +1,4 @@
+[![Read Project Report](https://img.shields.io/badge/Project_Report-PDF-red?logo=adobeacrobatreader&logoColor=white)](./cs259_project_report.pdf)
 # 259 Project README
 
 This repository contains scripts and utilities for running LLM-related tests, quantization, and training flows used in the cs259 project. This README documents the repository layout and shows how to run the most important workflows.
