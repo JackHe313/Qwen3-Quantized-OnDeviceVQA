@@ -1,0 +1,63 @@
+# General
+.DS_Store
+.env
+*.log
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors/IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Test/Cache
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Secrets
+credentials.json
+*.pem
+*.key
+
+# Model / large artifacts
+*.gguf
+*.ggml
+*.bin
+*.dat
+*.checkpoint
+*.ckpt
+*.safetensors
+*.pth
+
+# Outputs and temporary files
+output.json
+outputs/
+image.jpg
+
+# Misc
+wheelhouse/
+coverage/
+htmlcov/
+pip-wheel-metadata/
+
+cs259-hexagon-llama-cpp/
